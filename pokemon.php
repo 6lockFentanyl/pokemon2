@@ -34,7 +34,7 @@ class Pokemon
             $this->experiencia++;
             $this->sucessoChance = max(0.1, $this->sucessoChance - 0.1);
             $Pokemon2->sucessoChance = min(1.0, $Pokemon2->sucessoChance + 0.2);
-            return "Sucesso! {$this->nome} agora é nível {$this->experiencia}. Nova chance: " . ($Pokemon2->sucessoChance * 100) . "%". "\n{$Pokemon2->nome} continua nível {$Pokemon2->experiencia}. Chance aumentou para: " . ($Pokemon2->sucessoChance * 100) . "%";
+            return "Sucesso! {$this->nome} agora é nível {$this->experiencia}. Nova chance: " . ($Pokemon2->sucessoChance * 100) . "%". "\nO inimigo {$Pokemon2->nome} continua nível {$Pokemon2->experiencia}. Chance aumentou para: " . ($Pokemon2->sucessoChance * 100) . "%";
         } else {
             $Pokemon2->experiencia++;
             $this->sucessoChance = min(1.0, $this->sucessoChance + 0.2);
